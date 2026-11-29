@@ -15,6 +15,11 @@ Six FAST-style practice tests for 4th grade. Each test has two passages with dif
 | 5 | Advanced | Launch-day story · Rocket science | Argumentative |
 | 6 | Advanced | How hurricanes form · Storm poem | Expository |
 | 7 | Challenge | Lighthouse poem · How lighthouses solved sailors’ problems | Expository |
+| 8 | On level | Story about a swim meet · Poem about a high dive | Expository |
+| 9 | Challenge | Family story about an orange grove · Article on citrus greening | Argumentative |
+| 10 | Advanced | Folktale about a gopher tortoise · Poem about patience | Expository |
+
+**Full-Length FAST Practice:** a reading-only test the same length as the real end-of-year FAST: 5 passages (a story, a poem, two paired articles, a biography), 38 questions, and a 120-minute countdown. PDF: `pdfs/Grade4_FAST_Full_Length_Practice.pdf`.
 
 **Glossary:** like the real FAST, each reading passage has 3 harder words underlined with a small number. Tap a word to see its meaning, or read the Glossary at the end of the passage. Glossary words never overlap a vocabulary question.
 
