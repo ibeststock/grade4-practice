@@ -18,6 +18,7 @@ Six FAST-style practice tests for 4th grade. Each test has two passages with dif
 | 8 | On level | Story about a swim meet · Poem about a high dive | Expository |
 | 9 | Challenge | Family story about an orange grove · Article on citrus greening | Argumentative |
 | 10 | Advanced | Folktale about a gopher tortoise · Poem about patience | Expository |
+| 12 | Expert (Level 4–5) | Longer folktale about a greedy miller and a river · Poem in the river’s voice, full of figurative language · 20 questions | Expository |
 
 **Full-Length FAST Practice:** a reading-only test the same length as the real end-of-year FAST: 5 passages (a story, a poem, two paired articles, a biography), 38 questions, and a 120-minute countdown. PDF: `pdfs/Grade4_FAST_Full_Length_Practice.pdf`.
 
