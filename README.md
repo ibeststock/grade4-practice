@@ -22,6 +22,8 @@ Six FAST-style practice tests for 4th grade. Each test has two passages with dif
 
 **Full-Length FAST Practice:** a reading-only test the same length as the real end-of-year FAST: 5 passages (a story, a poem, two paired articles, a biography), 38 questions, and a 120-minute countdown. PDF: `pdfs/Grade4_FAST_Full_Length_Practice.pdf`.
 
+**FAST Math Diagnostic:** a full-length, hardest-level math test built on the FDOE Grade 4 blueprint: 40 questions (14 whole numbers, 13 fractions and decimals, 13 geometry, measurement and data), a 100-minute timer, and every question tagged with its B.E.S.T. benchmark (for example NSO.1.1) so results show exactly which skills need work.
+
 **Glossary:** like the real FAST, each reading passage has 3 harder words underlined with a small number. Tap a word to see its meaning, or read the Glossary at the end of the passage. Glossary words never overlap a vocabulary question.
 
 **Live answers (parents):** on the dashboard, press **● Live answers** next to any started test to see each answer as it's given: right ✓, not right ✗, or not answered yet, next to the correct answer and a short "why". It refreshes every 10 seconds and shows the essay as it's written. When you go over a test together, press **Mark** on any question she got wrong at first; the dashboard then shows a **first-try score** next to the final score. Marks are saved separately, so the student's own saves never erase them. When a test is retaken, earlier tries (scores and dates) are kept. To keep students from peeking, it asks for the family code once per browser session.
