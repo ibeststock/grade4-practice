@@ -70,3 +70,18 @@ Each student taps their name and types a 4-digit PIN. The first time, they creat
 **Forgot a PIN?** Open the Google Sheet, go to the Students tab, and clear that student's cell in the `pin` column. Next time, they'll make a new PIN.
 
 **Updating the script later:** after editing `Code.gs`, use **Deploy → Manage deployments → Edit → Version: New version**. This keeps the same URL.
+
+### Science (Florida Grade 4)
+
+A third subject with one 12-question quiz per unit, aligned to Florida's Grade 4 science benchmarks (SC.4.*). Pick the units the class has covered:
+
+| Unit | Topic |
+|---|---|
+| 1 | Thinking Like a Scientist (SC.4.N) |
+| 2 | Earth in Space: Moon phases, day/night, stars (SC.4.E.5) |
+| 3 | Earth's Structures: rocks, minerals, weathering, resources, Florida (SC.4.E.6) |
+| 4 | Matter and Its Changes (SC.4.P.8, SC.4.P.9) |
+| 5 | Energy, Heat and Motion (SC.4.P.10–12) |
+| 6 | Living Things and Their Environment (SC.4.L.16, SC.4.L.17) |
+
+PDFs: `pdfs/Grade4_Science_UnitN.pdf` or all six in `pdfs/Grade4_Science_All_Units.pdf`.
