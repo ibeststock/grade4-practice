@@ -84,4 +84,6 @@ A third subject with one 12-question quiz per unit, aligned to Florida's Grade 4
 | 5 | Energy, Heat and Motion (SC.4.P.10–12) |
 | 6 | Living Things and Their Environment (SC.4.L.16, SC.4.L.17) |
 
+**QMT Practice: Matter & Energy** (32 questions): deep practice for the school QMT on the class goals: forms of energy, conductors and insulators, physical properties of matter, and physical and chemical changes, with investigation and data-table questions. PDF: `pdfs/Grade4_Science_QMT_Practice.pdf`.
+
 PDFs: `pdfs/Grade4_Science_UnitN.pdf` or all six in `pdfs/Grade4_Science_All_Units.pdf`.
