@@ -28,6 +28,8 @@ Six FAST-style practice tests for 4th grade. Each test has two passages with dif
 
 **QMT Practice: Reading** (30 questions, 3 passages): practice for the school Quarterly Monitoring Tool on likely Quarter 2 skills: character, plot, theme, point of view, poetry, figurative language, summarizing and word parts. PDF: `pdfs/Grade4_Reading_QMT_Practice.pdf`.
 
+**QMT Practice: Reading · Expert** (30 questions, Level 4–5): a harder version with a longer first-person story and flashback, a free-verse poem built on an extended metaphor, an argument article, and close answer choices. PDF: `pdfs/Grade4_Reading_QMT_Practice_Expert.pdf`.
+
 **Glossary:** like the real FAST, each reading passage has 3 harder words underlined with a small number. Tap a word to see its meaning, or read the Glossary at the end of the passage. Glossary words never overlap a vocabulary question.
 
 **Live answers (parents):** on the dashboard, press **● Live answers** next to any started test to see each answer as it's given: right ✓, not right ✗, or not answered yet, next to the correct answer and a short "why". It refreshes every 10 seconds and shows the essay as it's written. When you go over a test together, press **Mark** on any question she got wrong at first; the dashboard then shows a **first-try score** next to the final score. Marks are saved separately, so the student's own saves never erase them. When a test is retaken, earlier tries (scores and dates) are kept. To keep students from peeking, it asks for the family code once per browser session.
